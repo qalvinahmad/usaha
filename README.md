@@ -6,6 +6,8 @@
 
 > First stage. All names and figures are invented and stay in the browser. There is no login or database yet.
 
+**[Live demo](https://pusat-unit-usaha.vercel.app)**
+
 ## Features
 
 - Profit or loss with its causes, traceable to each transaction
